@@ -1,0 +1,104 @@
+Hardware accelerator e.g. GPU is available in the environment, but no `device` argument is passed to the `Pipeline` object. Model will be on CPU.
+EXPECTED       LEVEL        DETECTED       INTENSITY  MATCH  TEXT
+------------------------------------------------------------------------------------------------------------------------
+Joy            Low          joy                0.393      ✓  I'm glad we decided to take this route today.
+Joy            Low          joy                0.352      ✓  The coffee tastes particularly good this morning.
+Joy            Low          joy                0.393      ✓  It's a pleasant afternoon to sit by the window.
+Joy            Medium       joy                0.454      ✓  I really appreciate the help you gave me earlier.
+Joy            Medium       joy                0.481      ✓  That was a very thoughtful gift, thank you so much.
+Joy            Medium       joy                0.464      ✓  I am so happy that our hard work is finally paying off.
+Joy            High         joy                0.456      ✓  We did it! The project is a complete success!
+Joy            High         joy                0.540      ✓  I am absolutely thrilled to share this wonderful news with you!
+Joy            High         joy                0.507      ✓  This is the happiest day of my entire life, I'm over the moon!
+Joy            High         surprise           0.662      ✗  OH MY GOD! I can't believe it! This is the most incredible thing ...
+
+Sadness        Low          neutral            0.303      ✗  I think I'd prefer to stay in tonight.
+Sadness        Low          sadness            0.334      ✓  It's a bit disappointing that the event was rained out.
+Sadness        Low          sadness            0.395      ✓  I'm feeling a little bit lonely this evening.
+Sadness        Medium       sadness            0.345      ✓  I'm sorry, but I don't think I can make it to the party.
+Sadness        Medium       sadness            0.459      ✓  I really miss how things used to be between us.
+Sadness        Medium       sadness            0.453      ✓  It hurts to know that we've grown so far apart.
+Sadness        High         concerned          0.321      ✗  I'm finding it very difficult to stay positive right now.
+Sadness        High         sadness            0.389      ✓  My heart is truly heavy with the weight of this loss.
+Sadness        High         sadness            0.459      ✓  I feel completely hollow inside, like nothing matters anymore.
+Sadness        High         sadness            0.457      ✓  I am utterly devastated... I don't know how I'm supposed to go on...
+
+Anger          Low          neutral            0.328      ✗  I'd appreciate it if you didn't do that again.
+Anger          Low          anger              0.356      ✓  I'm starting to get a little bit annoyed with these delays.
+Anger          Low          disgust            0.394      ✗  That was a very inconsiderate thing for you to say.
+Anger          Medium       neutral            0.382      ✗  I've asked you repeatedly to finish this task on time.
+Anger          Medium       concerned          0.252      ✗  This is becoming a serious problem that we need to address.
+Anger          Medium       anger              0.544      ✓  I am extremely frustrated by your lack of communication!
+Anger          High         anger              0.444      ✓  You have no right to treat people with such disrespect!
+Anger          High         anger              0.517      ✓  This is absolutely unacceptable and I won't stand for it!
+Anger          High         anger              0.629      ✓  I am livid! How could you be so incredibly incompetent?!
+Anger          High         anger              0.605      ✓  GET OUT! I am finished listening to your lies! I am done!
+
+Surprise       Low          surprise           0.376      ✓  Oh, I didn't see you standing there.
+Surprise       Low          surprise           0.456      ✓  I wasn't expecting the meeting to end so early.
+Surprise       Low          surprise           0.518      ✓  Did you really manage to finish that whole book today?
+Surprise       Medium       surprise           0.404      ✓  Wait, is that actually the famous actor over there?
+Surprise       Medium       surprise           0.503      ✓  Wow, I had no idea you were such a talented singer!
+Surprise       Medium       surprise           0.504      ✓  I am genuinely shocked that they offered you the position!
+Surprise       High         anger              0.406      ✗  You're joking! There's no way that's actually true!
+Surprise       High         surprise           0.555      ✓  What?! You're telling me we won the grand prize?!
+Surprise       High         surprise           0.633      ✓  I am completely stunned! This is totally unexpected!
+Surprise       High         surprise           0.643      ✓  UNBELIEVABLE! I am in total shock! How did this happen?!
+
+Fear           Low          concerned          0.396      ✗  I'm feeling a little bit uneasy about this.
+Fear           Low          surprise           0.366      ✗  Did you hear that strange noise coming from the hallway?
+Fear           Low          neutral            0.308      ✗  I'm not sure if we should be out here this late.
+Fear           Medium       surprise           0.251      ✗  My heart is racing a little bit faster than usual.
+Fear           Medium       disgust            0.332      ✗  I have a very bad feeling about what's coming next.
+Fear           Medium       fear               0.395      ✓  I'm actually quite scared of what might happen if we fail.
+Fear           High         fear               0.543      ✓  Please, can we just leave? I'm really starting to panic.
+Fear           High         concerned          0.279      ✗  Something is very wrong here, I can feel it in my bones.
+Fear           High         fear               0.547      ✓  I am absolutely terrified... I don't want to go in there!
+Fear           High         anger              0.545      ✗  HELP! SOMEBODY HELP! I'M TRAPPED AND I CAN'T GET OUT!
+
+Disgust        Low          disgust            0.391      ✓  The smell in this room is a bit unpleasant.
+Disgust        Low          disgust            0.355      ✓  I'm not a huge fan of the texture of this food.
+Disgust        Low          disgust            0.291      ✓  That was a rather distasteful joke to tell.
+Disgust        Medium       disgust            0.371      ✓  I find his behavior to be quite unprofessional.
+Disgust        Medium       disgust            0.369      ✓  Ugh, this place is much dirtier than I expected.
+Disgust        Medium       disgust            0.286      ✓  I am genuinely repulsed by the way they treat their staff.
+Disgust        High         disgust            0.511      ✓  That is absolutely sickening; how could anyone do that?
+Disgust        High         concerned          0.350      ✗  I can't even look at it without feeling physically ill.
+Disgust        High         disgust            0.573      ✓  It's revolting! The sheer greed on display is disgusting!
+Disgust        High         disgust            0.609      ✓  GET THAT AWAY FROM ME! It's absolutely vile and I won't touch it!
+
+Inquisitive    Low          inquisitive        0.350      ✓  Do you know what time it is?
+Inquisitive    Low          surprise           0.391      ✗  I wonder why they chose that specific color.
+Inquisitive    Low          inquisitive        0.475      ✓  Could you tell me a little bit more about your background?
+Inquisitive    Medium       inquisitive        0.507      ✓  What do you think the best approach would be for this?
+Inquisitive    Medium       surprise           0.344      ✗  I'm curious to know how this system actually works.
+Inquisitive    Medium       inquisitive        0.364      ✓  How exactly did you manage to solve that complex problem?
+Inquisitive    High         inquisitive        0.471      ✓  What are the long-term implications of this new policy?
+Inquisitive    High         inquisitive        0.446      ✓  Can you explain the reasoning behind this specific design?
+Inquisitive    High         inquisitive        0.346      ✓  I'm fascinated—what happens if we change this parameter?
+Inquisitive    High         surprise           0.522      ✗  I MUST know! How did you discover the secret to this technology?!
+
+Concerned      Low          concerned          0.384      ✓  Are you feeling alright today?
+Concerned      Low          neutral            0.252      ✗  I noticed you've been a bit quiet lately.
+Concerned      Low          inquisitive        0.412      ✗  Is there anything I can do to help you out?
+Concerned      Medium       concerned          0.391      ✓  I'm a little bit worried about your safety on this trip.
+Concerned      Medium       concerned          0.385      ✓  I think we should check in on them just to be sure.
+Concerned      Medium       concerned          0.378      ✓  I am genuinely concerned about the direction of this project.
+Concerned      High         concerned          0.423      ✓  Please be careful; the conditions out there are very dangerous.
+Concerned      High         concerned          0.465      ✓  I'm deeply worried that we might not meet the deadline.
+Concerned      High         concerned          0.287      ✓  I can't stop thinking about the risks involved in this plan.
+Concerned      High         surprise           0.533      ✗  Oh no! Are you okay?! Somebody call an ambulance, quickly!
+
+Neutral        Consistent   neutral            0.353      ✓  The meeting is scheduled for 10:00 AM.
+Neutral        Consistent   neutral            0.303      ✓  Please turn off the lights when you leave the room.
+Neutral        Consistent   neutral            0.363      ✓  The report contains fifty-five pages of data.
+Neutral        Consistent   neutral            0.309      ✓  Water boils at one hundred degrees Celsius.
+Neutral        Consistent   neutral            0.330      ✓  The train arrives at the station in ten minutes.
+Neutral        Consistent   neutral            0.379      ✓  I have attached the requested files to this email.
+Neutral        Consistent   neutral            0.240      ✓  The sky is mostly cloudy with a chance of rain.
+Neutral        Consistent   neutral            0.374      ✓  Please ensure your seatbelt is securely fastened.
+Neutral        Consistent   sadness            0.378      ✗  The library closes at nine o'clock this evening.
+Neutral        Consistent   neutral            0.383      ✓  Please refer to the manual for further instructions.
+
+========================================================================================================================
+TOTAL: 90 phrases | EMOTION ACCURACY: 67/90 (74.4%)
